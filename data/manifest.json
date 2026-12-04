@@ -72,18 +72,18 @@
     "product": "Credit card",
     "date_received": [
       "2025-01-01",
-      "2026-08-14"
+      "2026-07-31"
     ],
     "has_narrative": true
   },
-  "built_at_utc": "2026-12-04T08:14:14+00:00",
+  "built_at_utc": "2026-12-04T08:23:14+00:00",
   "rows_scanned": 10294495,
   "rows_full": 61951,
   "duplicates_removed": 0,
   "checks": {
-    "bulk_credit_card_complaints_same_window": 150653,
+    "bulk_credit_card_complaints_same_window": 146968,
     "share_of_narrative_ids_found_in_bulk": 1.0,
-    "share_of_bulk_complaints_with_narrative": 0.4112,
+    "share_of_bulk_complaints_with_narrative": 0.4215,
     "issue_label_agreement_with_bulk": 1.0
   },
   "rows_sample": 5000,
