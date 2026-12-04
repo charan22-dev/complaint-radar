@@ -1,0 +1,7 @@
+data/raw/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+.DS_Store
