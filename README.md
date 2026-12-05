@@ -21,4 +21,6 @@ uv run python scripts/01_build_dataset.py
 ```
 
 ## Status
-- [ ] Day 1: problem statement, reproducible pull, exploration, 100-complaint gold set ([labeling guide](LABELING_GUIDE.md))
+- [x] Day 1: problem statement, dataset (CFPB FOIA archive + bulk cross-check), exploration
+- [ ] Gold set: 100 hand-labelled complaints ([labeling guide](LABELING_GUIDE.md)); first 10 used to calibrate the guide
+- [ ] Day 2: classifier (`prompts/v1.txt`, `scripts/03_classify.py`) and evaluation (`scripts/04_evaluate.py`)
