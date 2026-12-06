@@ -1,0 +1,9 @@
+complaint_id,severity_human,severity_ai,root_cause_human,root_cause_ai,notes,summary
+15357946,1,3,credit_reporting,credit_reporting,There is no big threat to be honest,"Consumer found two unrecognized hard inquiries on their credit report from Citicards and another bank, tied to a Best Buy application, and wants them removed."
+18624425,2,4,fraud_not_resolved,fraud_not_resolved,Vague,"A Kohl's credit card was opened in the consumer's name without their consent, with charges billed; consumer paid and wants the fraudulent account closed and resolved."
+14004144,1,3,credit_reporting,credit_reporting,Vague,"Consumer says inaccurate late payment entries on their accounts are wrong, cites 15 USC 1666, and wants them corrected."
+12420871,1,3,credit_reporting,fraud_not_resolved,Vague,"A Best Buy card was opened fraudulently in the consumer's name and used for a purchase; Best Buy confirmed the fraud, and the consumer wants it resolved."
+17099856,5,3,account_closed_or_limit,account_closed_or_limit,Vague,"Consumer says the bank closed their account despite paying in full monthly, suspects age discrimination, and wants the 4% restaurant rewards honored."
+15810019,1,3,credit_reporting,credit_reporting,Vague,"Consumer says inaccurate late payment reporting on their accounts is unlawful under 15 USC 1666 and wants it corrected, noting payments were always on time."
+12723433,1,3,rewards_promo,rewards_promo,Vague,"Consumer was approved for an Amex Delta Gold card advertised with a sign-up miles bonus, but was later told they were ineligible and want the bonus honored."
+18742215,2,4,collections_conduct,fees_interest,Please look into this matter has soon as possible.,"Business owner says processor raised rates to about 5% despite a 0.18% lifetime guarantee, keeps debiting account, and wants debits stopped and overcharges refunded."
