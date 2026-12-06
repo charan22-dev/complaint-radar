@@ -115,7 +115,7 @@ df, tm, M, TEMPLATES = load()
 st.title("📡 Complaint Radar")
 st.caption("AI triage for a credit-card complaints team, evaluated on real CFPB complaints. "
            f"Model: Claude Haiku 5.5 · prompt {PROMPT_VERSION} · "
-           f"{M['issue_accuracy_holdout']['v3']}% issue accuracy on 1,000 unseen complaints · "
+           f"{M['issue_accuracy_holdout']['v3']}% issue accuracy on 1,000 held-out complaints · "
            f"${M['cost_per_1000_usd']:.2f} per 1,000 complaints")
 
 policy = st.sidebar.radio("Human-review policy", list(POLICIES), index=0,
@@ -239,7 +239,7 @@ with tab_method:
 stopped publishing narratives in Aug 2026; they were rebuilt from its FOIA Reading Room archive and cross-checked
 against the live bulk file (100% ID and label match).
 
-**Check 1 — issue vs the category the consumer chose**, on 1,000 complaints never used for prompt design:
+**Check 1 — issue vs the category the consumer chose**, on 1,000 held-out complaints (none read when writing the prompts):
 
 | Prompt | Accuracy | Macro F1 |
 |---|---|---|
