@@ -1,0 +1,10 @@
+complaint_id,severity_human,severity_ai,root_cause_human,root_cause_ai,notes,summary
+15357946,1,3,credit_reporting,credit_reporting,There is no big threat to be honest,Consumer received alerts of two hard inquiries from unrecognized lenders tied to a Best Buy application and wants them removed and the application stopped.
+18624425,2,4,fraud_not_resolved,fraud_not_resolved,Vague,A Kohl's card was opened in the consumer's name without their knowledge; they paid charges and want the fraudulent account resolved and closed.
+19244371,1,3,service_failure,service_failure,Vague,Consumer repeatedly failed to get payment assistance via chat; agent ended chat without help and consumer wants a working solution and respectful service.
+14004144,1,3,credit_reporting,credit_reporting,Vague,"Consumer says inaccurate late payment entries on their accounts are wrong, cites 15 USC 1666, and wants them corrected."
+12420871,1,4,credit_reporting,fraud_not_resolved,Vague,"A Best Buy card was opened and used in the consumer's name without permission; Best Buy confirmed the fraud, and the consumer wants it resolved."
+17099856,5,3,account_closed_or_limit,account_closed_or_limit,Vague,"Consumer says Synchrony closed their account citing payment risk despite paying in full monthly, suspects age discrimination and rewards avoidance, and wants it reviewed."
+15810019,1,3,credit_reporting,credit_reporting,Vague,"Consumer says inaccurate late payment entries on their accounts are wrong, cites 15 USC 1666, and wants them corrected."
+12723433,1,3,rewards_promo,rewards_promo,Vague,"Consumer was approved for an Amex Delta card advertised with a sign-up bonus, but was told afterward they are ineligible and wants the bonus honored."
+18742215,2,4,collections_conduct,fees_interest,Please look into this matter has soon as possible.,"Business merchant owner says the processor raised rates to about 5% without a signed agreement, continues unauthorized ACH debits, and wants them stopped and refunded."
