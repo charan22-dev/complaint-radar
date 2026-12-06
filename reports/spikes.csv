@@ -1,0 +1,9 @@
+month,root_cause,n,share_pct,prev3_avg_pct,ratio
+2025-09,credit_reporting,108,34.1,14.7,2.32
+2026-02,service_failure,13,9.9,5.3,1.86
+2025-08,credit_reporting,64,20.8,11.5,1.81
+2025-06,service_failure,15,4.9,2.9,1.71
+2025-12,service_failure,14,5.5,3.6,1.54
+2026-06,payment_processing,18,8.1,5.3,1.52
+2025-12,payment_processing,19,7.5,5.0,1.5
+2025-11,service_failure,16,5.2,3.5,1.5
