@@ -1,10 +1,34 @@
 # 📡 Complaint Radar
 
-**AI triage for a credit-card complaints team, tested on real CFPB complaints.**
-It reads a complaint, assigns the CFPB issue, a root cause, a 1–5 severity and risk flags (fraud, discrimination,
-vulnerable customer, legal threat), routes it to a queue, and decides whether a person must see it first.
+![Complaint Radar: share of monthly complaints citing US law peaked at 21.7% in September 2025](images/cover.png)
 
-**Live app:** https://complaint-radar-charan.streamlit.app · **Business case:** [MEMO.md](MEMO.md)
+**AI triage for a credit-card complaints team, tested on real CFPB complaints.**
+It reads a complaint, finds the root cause, scores its severity, flags risks such as fraud or a vulnerable customer, picks a queue, and decides whether a person must see it first.
+
+[**Live app**](https://complaint-radar-charan.streamlit.app) · [**Business case**](MEMO.md) · [Findings](reports/insights.md)
+
+*The app sleeps when nobody has used it for a while. If you see a "wake up" button, click it and give it a minute.*
+
+## The answer
+
+1. **It is accurate enough to pilot, not to run alone.** It matched the consumer's own category on 68.3% of 1,000 held-out complaints, against a 28.2% baseline.
+2. **It is cheap.** $0.23 per 1,000 complaints, 1.6 seconds each.
+3. **People stay in control.** About 13% of complaints go to a person first.
+4. **It helped surface a wave of templated complaints.** These ended in money back 0.4% of the time, against 17.0% for the rest, so they deserve their own queue.
+
+![The Radar tab of the app, showing the templated complaint wave](images/app_radar.png)
+
+## What this project shows
+
+| Skill | Where to look |
+|---|---|
+| LLM evaluation: held-out set, baseline, hand-labelled gold set, significance test | [scripts/04_evaluate.py](scripts/04_evaluate.py), [reports/](reports) |
+| Prompt iteration measured at each version (55.6% → 68.4% from v1 to v2) | [prompts/](prompts) |
+| Data engineering: 61,951 complaints rebuilt from an archive and cross-checked | [scripts/01_build_dataset.py](scripts/01_build_dataset.py) |
+| Shipping a working product | [streamlit_app.py](streamlit_app.py) |
+| Business communication | [MEMO.md](MEMO.md) |
+
+## Project summary
 
 | | |
 |---|---|
@@ -14,7 +38,7 @@ vulnerable customer, legal threat), routes it to a queue, and decides whether a 
 | **Model** | Claude Haiku 5.5, structured outputs, prompt caching, effort `low` |
 | **Today's process** | An agent reads each complaint, tags it, and routes it by hand. |
 
-## Results
+## Results in detail
 
 | Check | Result |
 |---|---|
@@ -90,3 +114,6 @@ uv run streamlit run streamlit_app.py
 ```
 
 Data: CFPB Consumer Complaint Database (public domain). Complaint narratives are consumer-submitted and unverified.
+
+---
+Built by [Charan Narayan](https://github.com/charan22-dev). See also: [Checkout Leak Finder](https://github.com/charan22-dev/checkout-leak), funnel analysis on 4.3 million GA4 events.
