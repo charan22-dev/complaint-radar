@@ -45,7 +45,7 @@ metrics = {
     "holdout_rows": "1000-2000",
     "issue_accuracy_holdout": {"v1": 55.6, "v2": 68.4, "v3": 68.3},
     "macro_f1_holdout": {"v1": 0.438, "v2": 0.444, "v3": 0.474},
-    "baseline_majority_class": 28.2,
+    "baseline_majority_class": 30.9,
     "v1_vs_v2_mcnemar": {"v2_right_v1_wrong": 158, "v1_right_v2_wrong": 30, "gain_pts": 12.8, "ci95": [10.2, 15.4]},
     "gold_n": 30,
     "gold_v3": {"severity_exact": 40.0, "severity_within_1": 73.3, "severity_kappa_qw": 0.49,

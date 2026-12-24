@@ -13,7 +13,7 @@
     "v2": 0.444,
     "v3": 0.474
   },
-  "baseline_majority_class": 28.2,
+  "baseline_majority_class": 30.9,
   "v1_vs_v2_mcnemar": {
     "v2_right_v1_wrong": 158,
     "v1_right_v2_wrong": 30,

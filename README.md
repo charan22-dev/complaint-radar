@@ -11,7 +11,7 @@ It reads a complaint, finds the root cause, scores its severity, flags risks suc
 
 ## The answer
 
-1. **It is accurate enough to pilot, not to run alone.** It matched the consumer's own category on 68.3% of 1,000 held-out complaints, against a 28.2% baseline.
+1. **It is accurate enough to pilot, not to run alone.** It matched the consumer's own category on 68.3% of 1,000 held-out complaints, against a 30.9% baseline.
 2. **It is cheap.** $0.23 per 1,000 complaints, 1.6 seconds each.
 3. **People stay in control.** About 13% of complaints go to a person first.
 4. **It helped surface a wave of templated complaints.** These ended in money back 0.4% of the time, against 17.0% for the rest, so they deserve their own queue.
@@ -42,7 +42,7 @@ It reads a complaint, finds the root cause, scores its severity, flags risks suc
 
 | Check | Result |
 |---|---|
-| Issue vs the category the **consumer** chose (1,000 held-out complaints) | **68.3%** accuracy (baseline: 28.2%) |
+| Issue vs the category the **consumer** chose (1,000 held-out complaints) | **68.3%** accuracy (baseline: 30.9%) |
 | v1 → v2 prompt (category definitions rebuilt from CFPB's own sub-issue lists) | **55.6% → 68.4%**, +12.8 pts, 95% CI 10.2–15.4, McNemar p < 10⁻²¹ |
 | Agreement with my hand labels (30 complaints) | root cause 80% (κ 0.76), fraud flag κ 0.92, severity 73% within ±1 (κ 0.49) |
 | Cost and speed | **$0.23 per 1,000 complaints**, 1.6 s median |
