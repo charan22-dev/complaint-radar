@@ -30,6 +30,11 @@ expect("hold-out accuracy", round((holdout.issue_ai == holdout.issue_cfpb).mean(
 expect("hold-out baseline", round(holdout.issue_cfpb.value_counts(normalize=True).iloc[0] * 100, 1), M["baseline_majority_class"])
 quoted = set(re.findall(r"against a ([\d.]+)% baseline|baseline: ([\d.]+)%", README))
 expect("every baseline in the README", {a or b for a, b in quoted}, {str(M["baseline_majority_class"])})
+MEMO = (ROOT / "MEMO.md").read_text(encoding="utf-8")
+expect("baseline in the memo", re.findall(r"baseline (\d+)%", MEMO), [str(round(M["baseline_majority_class"]))])
+volume = int(re.search(r"complaints per year \| ([\d,]+)", MEMO)[1].replace(",", ""))
+expect("memo reviewer hours", f"{round(volume * 0.87 * 4 / 60, -2):,.0f} reviewer hours" in MEMO, True)
+expect("memo model cost", f"${volume * 0.23 / 1000:.0f} a year" in MEMO, True)
 for label in (f"**{M['issue_accuracy_holdout']['v3']}%** accuracy (baseline: {M['baseline_majority_class']}%)",
               f"${M['cost_per_1000_usd']} per 1,000 complaints", f"{M['complaints_total']:,} CFPB"):
     expect(f"README says '{label}'", label in README, True)

@@ -11,7 +11,7 @@ Pilot AI first-pass triage on credit-card complaints with a **human-first rule f
 ## Why
 
 1. **It sorts accurately enough to route.** On 1,000 unseen CFPB complaints the model matched the category the
-   consumer chose 68% of the time (baseline 28%), and matched human labels on root cause 80% of the time and on fraud
+   consumer chose 68% of the time (baseline 31%), and matched human labels on root cause 80% of the time and on fraud
    near-perfectly (κ 0.92). Routing needs the right queue, not a perfect label.
 2. **It is cheap and fast.** $0.23 per 1,000 complaints, 1.6 seconds each.
 3. **It finds what the category field hides.** A wave of templated, law-citing complaints (up to 12.9% of a month's
@@ -24,12 +24,12 @@ Pilot AI first-pass triage on credit-card complaints with a **human-first rule f
 
 | Assumption | Value | Basis |
 |---|---|---|
-| Complaints per year | 242,027 | IndusInd Bank disclosure, FY 2025-26 (example of an Indian card issuer's volume) |
+| Credit-card complaints per year | 37,570 | IndusInd Bank, [Integrated Annual Report 2025-26](https://www.indusind.bank.in/content/dam/indusind-corporate/generic/IndusInd_Bank_Integrated_Report_2025-26.pdf), "Disclosure relating to Complaints" (example of an Indian card issuer's volume) |
 | Manual first-pass triage time | 4 minutes | Assumption — replace with your own time study |
 | Share auto-routed | 87% | Default policy on 5,000 CFPB complaints |
 
-**Result:** 242,027 × 87% × 4 min ≈ **14,000 reviewer hours a year (about 7 full-time staff)**, for about **$56 a year
-in model cost**. Each extra minute of manual triage time adds roughly 3,500 hours.
+**Result:** 37,570 × 87% × 4 min ≈ **2,200 reviewer hours a year (about 1 full-time person)**, for about **$9 a year
+in model cost**. Each extra minute of manual triage time adds roughly 550 hours.
 
 ## Risks and controls
 

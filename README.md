@@ -116,4 +116,4 @@ uv run streamlit run streamlit_app.py
 Data: CFPB Consumer Complaint Database (public domain). Complaint narratives are consumer-submitted and unverified.
 
 ---
-Built by [Charan Narayan](https://github.com/charan22-dev). See also: [Checkout Leak Finder](https://github.com/charan22-dev/checkout-leak), funnel analysis on 4.3 million GA4 events.
+Built by [Charan Narayan](https://github.com/charan22-dev). See also: [Checkout Leak Finder](https://github.com/charan22-dev/checkout-leak), funnel analysis on 4.3 million GA4 events, and [AI Report Builder](https://github.com/charan22-dev/ai-report-builder), weekly sales reports where every AI sentence is checked against the data.
